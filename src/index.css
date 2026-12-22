@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   bridgr design tokens
+   Deep forest + warm ivory + restrained champagne accent.
+------------------------------------------------------------------- */
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    sans-serif;
+  --font-serif: "Instrument Serif", ui-serif, Georgia, "Times New Roman", serif;
+
+  /* Primary — deep forest */
+  --color-forest-950: #07110c;
+  --color-forest-900: #0c1b14;
+  --color-forest-850: #10241a;
+  --color-forest-800: #152e21;
+  --color-forest-700: #1d3f2c;
+  --color-forest-600: #28573d;
+  --color-forest-500: #3b7656;
+
+  /* Warm off-white / ivory */
+  --color-ivory-50: #fcfaf5;
+  --color-ivory-100: #f6f2e9;
+  --color-ivory-200: #ebe5d8;
+  --color-ivory-300: #dcd3c0;
+
+  /* Restrained solar champagne */
+  --color-champagne-200: #f1e3c3;
+  --color-champagne-300: #e8d3a5;
+  --color-champagne-400: #d4b274;
+  --color-champagne-500: #b8935a;
+  --color-champagne-600: #96743f;
+
+  /* Supporting neutrals */
+  --color-stone-400: #a2a49f;
+  --color-stone-500: #747873;
+  --color-stone-600: #585c57;
+
+  /* Refined elevation */
+  --shadow-soft: 0 30px 80px -40px rgb(7 17 12 / 0.4);
+  --shadow-card: 0 18px 50px -30px rgb(7 17 12 / 0.28);
+
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-ivory-100 font-sans text-forest-900 antialiased;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background: var(--color-champagne-400);
+    color: var(--color-forest-950);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-champagne-500);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-[1400px] px-5 sm:px-8 lg:px-12;
+  }
+
+  .section-y {
+    @apply py-20 sm:py-28 lg:py-36;
+  }
+
+  /* Editorial serif accent used inside headings */
+  .serif-accent {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: -0.015em;
+  }
+
+  /* Subtle film grain for dark, photographic surfaces */
+  .grain {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+    background-size: 180px 180px;
+  }
+
+  .skip-link {
+    @apply fixed left-4 top-4 z-[100] -translate-y-24 rounded-full bg-forest-900 px-5 py-3 text-sm font-semibold text-ivory-50 shadow-card transition-transform duration-300 focus:translate-y-0;
+  }
+}
