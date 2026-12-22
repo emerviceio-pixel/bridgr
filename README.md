@@ -242,7 +242,17 @@ Other clickable contact points (`tel:`, `mailto:`) are wired to `siteConfig.phon
 
 ## Deployment
 
-The output is a static SPA (`dist/`), deployable to any static host.
+The output is a static SPA (`dist/`). GitHub Pages deployment is automated by `.github/workflows/deploy.yml` whenever changes are pushed to `main`.
+
+### GitHub Pages
+
+1. In the repository, open **Settings → Pages** and set the source to **GitHub Actions**.
+2. Push to `main`; the workflow installs from `package-lock.json`, builds the site with the `/bridgr/` base path, copies `index.html` to `404.html` for React Router route refreshes, and deploys `dist/`.
+3. Check the **Actions** tab for deployment status. The site URL is `https://emerviceio-pixel.github.io/bridgr/`.
+
+Vite's base path is enabled only in the GitHub Actions environment, so local development continues to use `/`. Local installation photos and the favicon use that same base-aware path.
+
+### Other static hosts
 
 - **Vercel / Netlify:** build command `npm run build`, output directory `dist`. Configure a rewrite so all routes fall back to `/index.html` (Netlify: `/*  /index.html  200`; Vercel: SPA rewrite in `vercel.json`).
 - **Other hosts:** ensure the same SPA fallback rule for `/about`, `/services`, `/projects` and `/contact`.

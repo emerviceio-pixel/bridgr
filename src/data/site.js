@@ -7,6 +7,7 @@
 
 const unsplash = (id, w = 1600) =>
   `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=80`
+const localImage = (path) => `${import.meta.env.BASE_URL}${path}`
 
 /* ------------------------------------------------------------------ */
 /*  Company                                                            */
@@ -129,7 +130,7 @@ export const aboutPreview = {
   cta: { label: 'More About Us', to: '/about' },
   imageMain: unsplash('1581092160562-40aa08e78837', 1200),
   imageMainAlt: 'Engineer reviewing technical drawings at a desk',
-  imageSmall: '/images/rooftop-technician-portrait.jpg',
+  imageSmall: localImage('images/rooftop-technician-portrait.jpg'),
   imageSmallAlt: 'bridgr technician securing solar panels on a rooftop',
 }
 
@@ -155,7 +156,7 @@ export const services = [
       'Battery-ready system architecture',
       'Grid connection & net-metering support',
     ],
-    image: '/images/rooftop-technician.jpg',
+    image: localImage('images/rooftop-technician.jpg'),
     imageAlt: 'Two bridgr installers fitting solar panels on a rooftop',
   },
 
@@ -176,7 +177,7 @@ export const services = [
       'ESG & carbon reporting data',
       'Phased rollout with zero downtime',
     ],
-    image: '/images/rooftop-install-team.jpg',
+    image: localImage('images/rooftop-install-team.jpg'),
     imageAlt: 'bridgr technician working on a rooftop solar installation',
   },
   {
@@ -216,7 +217,7 @@ export const services = [
       'Peak-shaving & tariff control',
       'Remote state-of-health monitoring',
     ],
-    image: '/images/inverter-battery-wall.jpg',
+    image: localImage('images/inverter-battery-wall.jpg'),
     imageAlt: 'Wall-mounted hybrid inverter with lithium battery storage',
   },
   {
@@ -236,7 +237,7 @@ export const services = [
       'Automatic source switching',
       'Priority load management',
     ],
-    image: '/images/solar-hybrid.jpeg',
+    image: localImage('images/solar-hybrid.jpeg'),
     imageAlt: 'Solar panels installed among trees in a green landscape',
   },
   {
@@ -256,7 +257,7 @@ export const services = [
       'Inverter & battery servicing',
       'Priority response support plans',
     ],
-    image: '/images/roof-install-rail.jpg',
+    image: localImage('images/roof-install-rail.jpg'),
     imageAlt: 'Technician fixing mounting rails during a rooftop solar installation',
   },
 ]
@@ -266,7 +267,7 @@ export const services = [
 /* ------------------------------------------------------------------ */
 
 export const whyChooseUs = {
-  image: '/images/rooftop-array-team.jpg',
+  image: localImage('images/rooftop-array-team.jpg'),
   imageAlt: 'bridgr installation team working on a rooftop solar array',
   imageCaption: 'Field engineering · Every installation',
   items: [
@@ -324,7 +325,7 @@ export const projects = [
     year: '2025',
     description:
       'A 12 kW rooftop array with battery backup that covers the household’s daytime load and keeps essentials running after dark.',
-    image: '/images/rooftop-modules.jpg',
+    image: localImage('images/rooftop-modules.jpg'),
     alt: 'Rooftop solar modules mounted on a blue metal roof',
     featured: true,
   },
@@ -336,7 +337,7 @@ export const projects = [
     year: '2025',
     description:
       'A 120 kWp rooftop installation delivering predictable daytime power for a food processing hub.',
-    image: '/images/industrial.jpeg',
+    image: localImage('images/industrial.jpeg'),
     alt: 'Aerial view of a large rooftop solar array on an industrial building',
     featured: true,
   },
@@ -348,7 +349,7 @@ export const projects = [
     year: '2024',
     description:
       'A phased commercial retrofit that cut grid demand by 90% without interrupting a single day.',
-    image: '/images/parakuo-estate.jpeg',
+    image: localImage('images/parakuo-estate.jpeg'),
     alt: 'High-rise office towers viewed from below',
     featured: false,
   },
@@ -360,7 +361,7 @@ export const projects = [
     year: '2024',
     description:
       'A hybrid off-grid system combining rooftop solar, storage and generator backup for a hillside guest retreat.',
-    image: '/images/rooftop-solar-array.jpg',
+    image: localImage('images/rooftop-solar-array.jpg'),
     alt: 'Rooftop solar array surrounded by trees',
     featured: true,
   },
@@ -384,7 +385,7 @@ export const projects = [
     year: '2023',
     description:
       'Solar and storage designed to protect critical care loads through grid interruptions and evening peaks.',
-    image: '/images/inverter-battery-wall.jpg',
+    image: localImage('images/inverter-battery-wall.jpg'),
     alt: 'Hybrid inverter and lithium battery storage installation',
     featured: false,
   },
@@ -396,7 +397,7 @@ export const projects = [
     year: '2024',
     description:
       'A solar-plus-storage microgrid that keeps a light-industrial cluster productive through evening peak tariffs.',
-    image: '/images/inverter-install.jpg',
+    image: localImage('images/inverter-install.jpg'),
     alt: 'Installers commissioning inverter and battery equipment',
     featured: false,
   },
@@ -408,7 +409,7 @@ export const projects = [
     year: '2023',
     description:
       'A shared ground-mounted array delivering clean power across a residential estate and its community facilities.',
-    image: '/images/ada.jpeg',
+    image: localImage('images/ada.jpeg'),
     alt: 'Aerial view of solar panels on green grass',
     featured: true,
   },
@@ -493,7 +494,7 @@ export const aboutPage = {
       'Our team brings together electrical engineers, project managers and certified installers who care about the details others overlook: cable routes, roof integrity, commissioning records and the quiet performance of a system years after the final invoice.',
       'We work across residential, commercial and industrial scales. Whether the brief is a family home or a production facility, the standard is the same: honest advice, precise engineering and a system built to last.',
     ],
-    image: '/images/rooftop-installers.jpg',
+    image: localImage('images/rooftop-installers.jpg'),
     imageAlt: 'Two bridgr installers fitting solar modules on a rooftop',
     imageSmall: unsplash('1559302504-64aae6ca6b6d', 800),
     imageSmallAlt: 'Technician wiring a solar installation',
