@@ -413,9 +413,6 @@ export const projects = [
   },
 ]
 
-export const projectsNote =
-  'Sample project records shown for layout purposes. Verified project details will be added before launch.'
-
 /* ------------------------------------------------------------------ */
 /*  Process                                                            */
 /* ------------------------------------------------------------------ */

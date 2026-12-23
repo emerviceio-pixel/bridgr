@@ -5,7 +5,7 @@ import usePageMeta from '../hooks/usePageMeta'
 import PageHero from '../components/ui/PageHero'
 import Reveal, { EASE } from '../components/ui/Reveal'
 import FinalCTA from '../components/sections/FinalCTA'
-import { projects, projectsNote, projectsPage } from '../data/site'
+import { projects, projectsPage } from '../data/site'
 
 const tileLayout = [
   { span: 'lg:col-span-7', aspect: 'aspect-[16/11]' },
@@ -74,16 +74,10 @@ export default function Projects() {
               aria-live="polite"
               className="text-xs font-semibold uppercase tracking-[0.16em] text-stone-500"
             >
-              {filtered.length} {filtered.length === 1 ? 'project' : 'projects'}
+              {filtered.length} {filtered.length === 1 ? 'project' : 'sample projects'}
             </p>
           </div>
 
-          <Reveal delay={0.05}>
-            <p className="mt-5 flex max-w-2xl items-start gap-2.5 text-xs leading-relaxed text-stone-500">
-              <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-champagne-600" aria-hidden="true" />
-              <span>{projectsNote}</span>
-            </p>
-          </Reveal>
 
           {/* Gallery */}
           <motion.div
