@@ -12,6 +12,7 @@ export default function Home() {
   usePageMeta(
     'Lamamda — Powering Tomorrow. Today.',
     'Lamamda designs, installs and maintains premium solar energy solutions for homes, businesses and industries. Smarter solar, engineered end to end.',
+    { canonical: 'https://lamamda.store/', robots: 'index, follow' },
   )
 
   return (

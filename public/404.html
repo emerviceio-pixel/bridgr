@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Lamamda</title>
+    <script>
+      (function (l) {
+        var path = l.pathname;
+        var query = l.search ? l.search.slice(1).replace(/&/g, '~and~') : '';
+        var redirect = l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '')
+          + '/?p=' + encodeURI(path)
+          + (query ? '&q=' + encodeURIComponent(query) : '')
+          + l.hash;
+        l.replace(redirect);
+      })(window.location);
+    </script>
+  </head>
+  <body></body>
+</html>

@@ -12,6 +12,7 @@ export default function Services() {
   usePageMeta(
     'Services & Solutions — Lamamda',
     'Explore Lamamda solar services: residential, commercial and industrial solar, battery storage, hybrid systems, maintenance and technical support.',
+    { canonical: 'https://lamamda.store/services', robots: 'index, follow' },
   )
 
   return (

@@ -10,6 +10,7 @@ export default function Contact() {
   usePageMeta(
     'Contact — Lamamda',
     'Talk to Lamamda about your solar project. Call, email or send an enquiry and a solar specialist will respond within one business day.',
+    { canonical: 'https://lamamda.store/contact', robots: 'index, follow' },
   )
 
   const contactItems = [

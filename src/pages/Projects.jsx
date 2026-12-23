@@ -22,6 +22,7 @@ export default function Projects() {
   usePageMeta(
     'Projects — Lamamda',
     'Explore solar installations delivered by Lamamda across residential, commercial, industrial and storage projects.',
+    { canonical: 'https://lamamda.store/projects', robots: 'index, follow' },
   )
 
   const [filter, setFilter] = useState('All')

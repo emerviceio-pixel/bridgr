@@ -17,6 +17,7 @@ export default function About() {
   usePageMeta(
     'About Us — Lamamda',
     'Learn about Lamamda: our story, mission and the engineering discipline behind our solar energy solutions for homes, businesses and industries.',
+    { canonical: 'https://lamamda.store/about', robots: 'index, follow' },
   )
 
   const { hero, story, pillars, values } = aboutPage

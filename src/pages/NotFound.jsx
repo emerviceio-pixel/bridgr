@@ -6,6 +6,7 @@ export default function NotFound() {
   usePageMeta(
     'Page not found — Lamamda',
     'The page you are looking for could not be found. Return to the Lamamda homepage or contact our team.',
+    { canonical: null, robots: 'noindex, follow' },
   )
 
   return (
