@@ -8,7 +8,7 @@ export default function TrustStats() {
   return (
     <section
       id="trust"
-      aria-label="bridgr by the numbers"
+      aria-label="Lamamda by the numbers"
       className="scroll-mt-24 border-b border-forest-900/10 bg-ivory-100"
     >
       <div className="container-x py-16 sm:py-20 lg:py-24">

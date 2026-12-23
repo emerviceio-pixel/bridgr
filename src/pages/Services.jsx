@@ -10,8 +10,8 @@ import { services, servicesPage } from '../data/site'
 
 export default function Services() {
   usePageMeta(
-    'Services & Solutions — bridgr',
-    'Explore bridgr solar services: residential, commercial and industrial solar, battery storage, hybrid systems, maintenance and technical support.',
+    'Services & Solutions — Lamamda',
+    'Explore Lamamda solar services: residential, commercial and industrial solar, battery storage, hybrid systems, maintenance and technical support.',
   )
 
   return (

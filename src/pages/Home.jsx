@@ -10,8 +10,8 @@ import FinalCTA from '../components/sections/FinalCTA'
 
 export default function Home() {
   usePageMeta(
-    'bridgr — Powering Tomorrow. Today.',
-    'bridgr designs, installs and maintains premium solar energy solutions for homes, businesses and industries. Smarter solar, engineered end to end.',
+    'Lamamda — Powering Tomorrow. Today.',
+    'Lamamda designs, installs and maintains premium solar energy solutions for homes, businesses and industries. Smarter solar, engineered end to end.',
   )
 
   return (

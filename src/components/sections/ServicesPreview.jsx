@@ -46,7 +46,7 @@ export default function ServicesPreview() {
           </div>
           <Reveal delay={0.16} className="max-w-sm lg:pb-1">
             <p className="text-base leading-relaxed text-stone-600">
-              From the first site visit to long-term monitoring, every bridgr
+              From the first site visit to long-term monitoring, every Lamamda
               system is designed, installed and supported by one accountable
               team.
             </p>

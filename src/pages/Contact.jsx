@@ -8,8 +8,8 @@ import { contactPage, siteConfig } from '../data/site'
 
 export default function Contact() {
   usePageMeta(
-    'Contact — bridgr',
-    'Talk to bridgr about your solar project. Call, email or send an enquiry and a solar specialist will respond within one business day.',
+    'Contact — Lamamda',
+    'Talk to Lamamda about your solar project. Call, email or send an enquiry and a solar specialist will respond within one business day.',
   )
 
   const contactItems = [

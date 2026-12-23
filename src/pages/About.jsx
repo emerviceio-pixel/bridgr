@@ -15,8 +15,8 @@ const valueIcons = {
 
 export default function About() {
   usePageMeta(
-    'About Us — bridgr',
-    'Learn about bridgr: our story, mission and the engineering discipline behind our solar energy solutions for homes, businesses and industries.',
+    'About Us — Lamamda',
+    'Learn about Lamamda: our story, mission and the engineering discipline behind our solar energy solutions for homes, businesses and industries.',
   )
 
   const { hero, story, pillars, values } = aboutPage

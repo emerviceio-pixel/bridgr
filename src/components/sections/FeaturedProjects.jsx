@@ -35,7 +35,7 @@ export default function FeaturedProjects() {
           <Reveal delay={0.16} className="max-w-sm lg:pb-1">
             <p className="text-base leading-relaxed text-stone-600">
               Every installation is a long-term commitment. These are a few
-              recent systems designed, delivered and supported by bridgr.
+              recent systems designed, delivered and supported by Lamamda.
             </p>
             <Link
               to="/projects"

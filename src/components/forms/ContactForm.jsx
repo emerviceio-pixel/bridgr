@@ -181,7 +181,7 @@ export default function ContactForm() {
           Thank you{submittedName ? `, ${submittedName}` : ''}.
         </h3>
         <p className="mt-3 max-w-md text-base leading-relaxed text-stone-600">
-          Your enquiry has been received. A bridgr solar specialist will review
+          Your enquiry has been received. A Lamamda solar specialist will review
           your details and get back to you within one business day.
         </p>
         <p className="mt-6 max-w-md text-xs leading-relaxed text-stone-500">

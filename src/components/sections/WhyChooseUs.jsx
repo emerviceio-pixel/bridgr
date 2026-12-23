@@ -23,7 +23,7 @@ const iconMap = {
 export default function WhyChooseUs() {
   return (
     <section
-      id="why-bridgr"
+      id="why-lamamda"
       className="section-y relative scroll-mt-24 overflow-hidden bg-forest-900 text-ivory-50"
     >
       <div
@@ -40,7 +40,7 @@ export default function WhyChooseUs() {
         <div className="lg:col-span-5">
           <div className="lg:sticky lg:top-28">
             <Reveal>
-              <Eyebrow theme="dark">Why bridgr</Eyebrow>
+              <Eyebrow theme="dark">Why Lamamda</Eyebrow>
             </Reveal>
             <Reveal delay={0.08}>
               <h2 className="mt-5 text-4xl font-extrabold leading-[1.02] tracking-[-0.035em] sm:text-5xl">

@@ -112,7 +112,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 1.05, duration: 0.8, ease: EASE }}
           className="absolute bottom-28 right-12 hidden w-[300px] border border-ivory-50/15 bg-forest-950/60 p-6 backdrop-blur-md xl:block"
-          aria-label="bridgr capabilities"
+          aria-label="Lamamda capabilities"
         >
           <p className="flex items-center gap-2.5 text-[10px] font-bold uppercase tracking-[0.2em] text-champagne-300">
             <span className="relative flex h-2 w-2" aria-hidden="true">

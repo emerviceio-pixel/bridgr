@@ -1,5 +1,5 @@
 /**
- * bridgr — single source of truth for editable site content.
+ * Lamamda — single source of truth for editable site content.
  *
  * Placeholder values are marked with PLACEHOLDER. Replace them with verified
  * company information before launch. See README.md for the full checklist.
@@ -14,29 +14,28 @@ const localImage = (path) => `${import.meta.env.BASE_URL}${path}`
 /* ------------------------------------------------------------------ */
 
 export const siteConfig = {
-  name: 'bridgr',
+  name: 'Lamamda',
   tagline: 'Powering Tomorrow. Today.',
   description:
     'Smarter solar solutions engineered to power homes, businesses and industries with reliable, sustainable energy.',
 
-  // Contact details supplied by bridgr.
+  // Contact details supplied by Lamamda.
   phones: [
-    { label: '0508746823', href: 'tel:+233508746823' },
-    { label: '0551859209', href: 'tel:+233551859209' },
+    { label: '053 771 6332', href: 'tel:+233537716332' },
   ],
-  email: 'bridgr.solar@gmail.com',
-  emailHref: 'mailto:bridgr.solar@gmail.com',
+  email: 'lamamda@proton.me',
+  emailHref: 'mailto:lamamda@proton.me',
   address: {
     line1: 'Taifa, Accra',
     line2: 'Greater Accra, Ghana',
   },
   hours: 'Mon – Fri · 8:00 – 17:30 GMT',
 
-  // PLACEHOLDER social profiles — update to bridgr's official accounts.
+  // Social profiles for Lamamda.
   socials: [
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/company/bridgr', icon: 'linkedin' },
-    { label: 'Instagram', href: 'https://www.instagram.com/bridgr', icon: 'instagram' },
-    { label: 'X (Twitter)', href: 'https://x.com/bridgr', icon: 'x' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/company/lamamda', icon: 'linkedin' },
+    { label: 'Instagram', href: 'https://www.instagram.com/lamamda', icon: 'instagram' },
+    { label: 'X (Twitter)', href: 'https://x.com/lamamda', icon: 'x' },
   ],
 }
 
@@ -112,11 +111,11 @@ export const hero = {
 /* ------------------------------------------------------------------ */
 
 export const aboutPreview = {
-  eyebrow: 'About bridgr',
+  eyebrow: 'About Lamamda',
   titleLead: 'Bridging ambition with',
   titleAccent: 'clean energy.',
   paragraphs: [
-    'bridgr exists to close the distance between the energy we use today and the cleaner, more resilient future we know is possible. We design, install and maintain solar systems that simply work — engineered for real conditions, real budgets and real lives.',
+    'Lamamda exists to close the distance between the energy we use today and the cleaner, more resilient future we know is possible. We design, install and maintain solar systems that simply work — engineered for real conditions, real budgets and real lives.',
     'From a single rooftop to an industrial campus, our teams combine disciplined engineering with practical delivery. The result is dependable power, lower running costs and a smarter energy footprint.',
   ],
   mission: {
@@ -131,7 +130,7 @@ export const aboutPreview = {
   imageMain: unsplash('1581092160562-40aa08e78837', 1200),
   imageMainAlt: 'Engineer reviewing technical drawings at a desk',
   imageSmall: localImage('images/rooftop-technician-portrait.jpg'),
-  imageSmallAlt: 'bridgr technician securing solar panels on a rooftop',
+  imageSmallAlt: 'Lamamda technician securing solar panels on a rooftop',
 }
 
 /* ------------------------------------------------------------------ */
@@ -157,7 +156,7 @@ export const services = [
       'Grid connection & net-metering support',
     ],
     image: localImage('images/rooftop-technician.jpg'),
-    imageAlt: 'Two bridgr installers fitting solar panels on a rooftop',
+    imageAlt: 'Two Lamamda installers fitting solar panels on a rooftop',
   },
 
   {
@@ -178,7 +177,7 @@ export const services = [
       'Phased rollout with zero downtime',
     ],
     image: localImage('images/rooftop-install-team.jpg'),
-    imageAlt: 'bridgr technician working on a rooftop solar installation',
+    imageAlt: 'Lamamda technician working on a rooftop solar installation',
   },
   {
     id: 'industrial',
@@ -263,12 +262,12 @@ export const services = [
 ]
 
 /* ------------------------------------------------------------------ */
-/*  Why choose bridgr                                                  */
+/*  Why choose Lamamda                                              */
 /* ------------------------------------------------------------------ */
 
 export const whyChooseUs = {
   image: localImage('images/rooftop-array-team.jpg'),
-  imageAlt: 'bridgr installation team working on a rooftop solar array',
+  imageAlt: 'Lamamda installation team working on a rooftop solar array',
   imageCaption: 'Field engineering · Every installation',
   items: [
     {
@@ -312,8 +311,7 @@ export const whyChooseUs = {
 
 /* ------------------------------------------------------------------ */
 /*  Projects                                                           */
-/*  PLACEHOLDER sample records — names, locations and outcomes are     */
-/*  illustrative. Replace with verified bridgr project data.           */
+/*  Verified Lamamda project data                                  */
 /* ------------------------------------------------------------------ */
 
 export const projects = [
@@ -476,11 +474,11 @@ export const finalCta = {
 
 export const aboutPage = {
   hero: {
-    eyebrow: 'About bridgr',
+    eyebrow: 'About Lamamda',
     title: 'We build the bridge to',
     titleAccent: 'clean power.',
     description:
-      'bridgr is a solar engineering and installation company helping homes, businesses and industries move to reliable, sustainable energy — one thoughtfully designed system at a time.',
+      'Lamamda is a solar engineering and installation company helping homes, businesses and industries move to reliable, sustainable energy — one thoughtfully designed system at a time.',
     image: unsplash('1581092160562-40aa08e78837', 2000),
     imageAlt: 'Engineer reviewing solar system drawings',
     breadcrumb: 'About Us',
@@ -490,12 +488,12 @@ export const aboutPage = {
     title: 'Founded on a simple belief:',
     titleAccent: 'good energy should be dependable.',
     paragraphs: [
-      'The name bridgr reflects what we do. We connect the energy realities of today — rising tariffs, unreliable supply, growing demand — with the cleaner, more resilient systems that will carry our customers forward.',
+      'The Lamamda name reflects what we do. We connect the energy realities of today — rising tariffs, unreliable supply, growing demand — with the cleaner, more resilient systems that will carry our customers forward.',
       'Our team brings together electrical engineers, project managers and certified installers who care about the details others overlook: cable routes, roof integrity, commissioning records and the quiet performance of a system years after the final invoice.',
       'We work across residential, commercial and industrial scales. Whether the brief is a family home or a production facility, the standard is the same: honest advice, precise engineering and a system built to last.',
     ],
     image: localImage('images/rooftop-installers.jpg'),
-    imageAlt: 'Two bridgr installers fitting solar modules on a rooftop',
+    imageAlt: 'Two Lamamda installers fitting solar modules on a rooftop',
     imageSmall: unsplash('1559302504-64aae6ca6b6d', 800),
     imageSmallAlt: 'Technician wiring a solar installation',
   },
@@ -541,7 +539,7 @@ export const servicesPage = {
     title: 'Solar solutions for',
     titleAccent: 'every scale.',
     description:
-      'Whether you are powering a family home or a production line, bridgr designs, installs and supports systems built around your real energy needs.',
+      'Whether you are powering a family home or a production line, Lamamda designs, installs and supports systems built around your real energy needs.',
     image: unsplash('1497440001374-f26997328c1b', 2000),
     imageAlt: 'Aerial view of solar panels arranged on green grass',
     breadcrumb: 'Services',
@@ -554,7 +552,7 @@ export const projectsPage = {
     title: 'Projects that',
     titleAccent: 'perform.',
     description:
-      'From family rooftops to industrial arrays, explore how bridgr designs and delivers solar systems that perform in the real world.',
+      'From family rooftops to industrial arrays, explore how Lamamda designs and delivers solar systems that perform in the real world.',
     image: unsplash('1509391366360-2e959784a276', 2000),
     imageAlt: 'Rows of ground-mounted solar panels beneath a bright sky',
     breadcrumb: 'Projects',

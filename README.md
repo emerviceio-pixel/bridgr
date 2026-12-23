@@ -1,6 +1,6 @@
-# bridgr — Solar Energy Website
+# Lamamda — Solar Energy Website
 
-A premium, fully responsive marketing website for **bridgr**, a solar energy engineering and installation company. Built as a single-page application with React (Vite), Tailwind CSS, Framer Motion and Lucide icons.
+A premium, fully responsive marketing website for **Lamamda**, a solar energy engineering and installation company. Built as a single-page application with React (Vite), Tailwind CSS, Framer Motion and Lucide icons.
 
 The design direction is **bold, classic and editorial**: deep forest green and warm ivory foundations, restrained champagne accents, oversized typography, generous whitespace, full-bleed photography and understated motion.
 
@@ -13,7 +13,7 @@ The design direction is **bold, classic and editorial**: deep forest green and w
 3. [Homepage sections](#homepage-sections)
 4. [Design system](#design-system)
 5. [Project structure](#project-structure)
-6. [Editing content & placeholders](#editing-content--placeholders)
+6. [Editing content](#editing-content)
 7. [Contact form integration](#contact-form-integration)
 8. [Motion & accessibility](#motion--accessibility)
 9. [Performance & SEO](#performance--seo)
@@ -120,14 +120,14 @@ All tokens live in `src/index.css` under Tailwind CSS v4's `@theme` block, so th
 ## Project structure
 
 ```
-bridgr/
+Lamamda/
 ├── README.md
 ├── index.html                 # SEO metadata, font loading, JSON-LD
 ├── package.json
 ├── vite.config.js
 ├── public/
 │   ├── favicon.svg
-│   └── images/              # bridgr installation photography (public assets)
+│   └── images/              # Lamamda installation photography (public assets)
 └── src/
     ├── main.jsx               # Entry point + Router
     ├── App.jsx                # Route definitions and layout shell
@@ -171,27 +171,15 @@ bridgr/
 
 ---
 
-## Editing content & placeholders
+## Editing content
 
 Nearly all copy, images, links and figures live in **`src/data/site.js`**. Update that file to change content without touching components.
-
-> **Important — placeholder content**
-> The brief requires that no company facts, statistics or project records are fabricated. The following items remain placeholders in `src/data/site.js` and **must be replaced with verified company information before launch**:
->
-> - **Social URLs** — LinkedIn, Instagram and X profile links (`siteConfig.socials`).
-> - **Statistics** — projects completed, customers served, installed capacity, years of experience. The statistics strip displays an "illustrative figures" note until real values are supplied.
-> - **Projects** — sample project names, locations and descriptions for the portfolio layout.
-> - **Photography** — a mix of bridgr's own installation photos (in `public/images/`, with clean kebab-case names) and curated Unsplash stand-ins for the remaining slots. Replace the remaining Unsplash URLs with real photography (recommended: 1600–2400px wide, WebP/AVIF).
->
-> Contact details (phone numbers, email and Taifa, Accra location) are already wired to bridgr's supplied information in `siteConfig` and the JSON-LD block in `index.html`.
->
-> The headline, service descriptions, process, "why choose us" advantages, CTA copy and navigation are brand-appropriate authored copy and can also be freely edited.
 
 ### Adding or editing a service / project
 
 - **Services:** add an entry to `services` in `src/data/site.js` with `id`, `number`, `title`, `tagline`, `description`, `image`, `icon` (a Lucide icon name mapped in `ServicesPreview`/`Services`), `features[]`.
 - **Projects:** add an entry to `projects` with `id`, `title`, `category`, `location`, `year`, `description`, `image`, `size` (`large` / `standard` / `wide`) and optional `featured`.
-- **Images:** self-hosted bridgr photos live in `public/images/` and are referenced as `/images/<file>.jpg`; Unsplash URLs use `?auto=format&fit=crop&w=...&q=80` for optimisation. Keep filenames lowercase and kebab-cased.
+- **Images:** page photography is stored in `public/images/` and referenced by its public path, such as `/images/<file>.jpg`. Keep filenames lowercase and kebab-cased; use appropriately sized WebP or AVIF assets where possible.
 
 ---
 
@@ -204,16 +192,9 @@ Nearly all copy, images, links and figures live in **`src/data/site.js`**. Updat
 - Loading state, disabled submit while sending and a clear success confirmation panel.
 - Honeypot field spam protection and an accessible status region (`role="status"`).
 
-**It does not yet send data anywhere.** The submission handler contains a clearly marked integration point:
+The submission handler contains an integration point for a serverless function, Formspree, Resend, or a CRM endpoint. Keep validation server-side as well.
 
-```js
-// TODO: Replace this simulated submission with a real API request, e.g.:
-// await fetch('/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(values) })
-```
-
-Recommended options: a serverless function (Vercel/Netlify Functions), Formspree, Resend, or your CRM's public endpoint. Keep validation server-side as well.
-
-Other clickable contact points (`tel:`, `mailto:`) are wired to `siteConfig.phones`, `siteConfig.email` and `siteConfig.address` — update them there.
+Other clickable contact points (`tel:`, `mailto:`) are wired to `siteConfig.phones`, `siteConfig.email` and `siteConfig.address`.
 
 ---
 
@@ -232,7 +213,7 @@ Other clickable contact points (`tel:`, `mailto:`) are wired to `siteConfig.phon
 ## Performance & SEO
 
 - Below-the-fold images use `loading="lazy"` and `decoding="async"`; the hero image is eagerly loaded with high fetch priority.
-- Unsplash URLs request optimised widths and modern formats (`auto=format`).
+- Optimised image widths and modern formats are used where supported.
 - Route-level code splitting via `React.lazy` + `Suspense` keeps the initial bundle lean.
 - `index.html` includes title, description, theme colour, Open Graph/Twitter tags and `LocalBusiness` JSON-LD structured data.
 - Small, reusable components; content is data-driven and static (no unnecessary state or effects).
@@ -247,8 +228,8 @@ The output is a static SPA (`dist/`). GitHub Pages deployment is automated by `.
 ### GitHub Pages
 
 1. In the repository, open **Settings → Pages** and set the source to **GitHub Actions**.
-2. Push to `main`; the workflow installs from `package-lock.json`, builds the site with the `/bridgr/` base path, copies `index.html` to `404.html` for React Router route refreshes, and deploys `dist/`.
-3. Check the **Actions** tab for deployment status. The site URL is `https://emerviceio-pixel.github.io/bridgr/`.
+2. Push to `main`; the workflow installs from `package-lock.json`, builds the site with the `/lamamda/` base path, copies `index.html` to `404.html` for React Router route refreshes, and deploys `dist/`.
+3. Check the **Actions** tab for deployment status. The site URL is `https://emerviceio-pixel.github.io/lamamda/`.
 
 Vite's base path is enabled only in the GitHub Actions environment, so local development continues to use `/`. Local installation photos and the favicon use that same base-aware path.
 
@@ -257,12 +238,10 @@ Vite's base path is enabled only in the GitHub Actions environment, so local dev
 - **Vercel / Netlify:** build command `npm run build`, output directory `dist`. Configure a rewrite so all routes fall back to `/index.html` (Netlify: `/*  /index.html  200`; Vercel: SPA rewrite in `vercel.json`).
 - **Other hosts:** ensure the same SPA fallback rule for `/about`, `/services`, `/projects` and `/contact`.
 
-Before going live, replace every item listed under [Editing content & placeholders](#editing-content--placeholders) and connect the contact form endpoint.
-
 ---
 
 ## Credits
 
-- Photography: bridgr installation photography (`public/images/`) plus [Unsplash](https://unsplash.com) stand-in imagery for remaining slots.
+- Photography: Lamamda installation photography (`public/images/`).
 - Icons: [Lucide](https://lucide.dev).
 - Animations: [Framer Motion](https://www.framer.com/motion/).

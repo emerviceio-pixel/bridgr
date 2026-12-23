@@ -20,8 +20,8 @@ const tileLayout = [
 
 export default function Projects() {
   usePageMeta(
-    'Projects — bridgr',
-    'Explore solar installations delivered by bridgr across residential, commercial, industrial and storage projects.',
+    'Projects — Lamamda',
+    'Explore solar installations delivered by Lamamda across residential, commercial, industrial and storage projects.',
   )
 
   const [filter, setFilter] = useState('All')
