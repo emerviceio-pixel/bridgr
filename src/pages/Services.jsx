@@ -61,7 +61,7 @@ export default function Services() {
                       className="h-full w-full object-cover"
                     />
                     <span className="absolute left-4 top-4 border border-ivory-50/25 bg-forest-950/55 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.18em] text-ivory-50 backdrop-blur-sm">
-                      {service.number} · {service.tagline}
+                      {service.tagline}
                     </span>
                   </div>
                 </Reveal>

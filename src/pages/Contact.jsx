@@ -159,10 +159,7 @@ export default function Contact() {
                 delay={index * 0.08}
                 className="border-t border-forest-900/15 pt-6"
               >
-                <span className="font-serif text-3xl italic text-champagne-600">
-                  {step.number}
-                </span>
-                <h3 className="mt-3 text-xl font-bold tracking-[-0.015em] text-forest-900">
+                <h3 className="text-xl font-bold tracking-[-0.015em] text-forest-900">
                   {step.title}
                 </h3>
                 <p className="mt-2.5 max-w-sm text-sm leading-relaxed text-stone-600">

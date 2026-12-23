@@ -87,7 +87,6 @@ export default function ServicesPreview() {
                 />
                 <div className="relative p-7 sm:p-9 lg:p-10">
                   <p className="flex items-center gap-3 text-[10px] font-bold uppercase tracking-[0.22em] text-champagne-300">
-                    <span>{service.number}</span>
                     <span className="h-px w-6 bg-champagne-300/60" aria-hidden="true" />
                     <span>{service.tagline}</span>
                   </p>
@@ -125,9 +124,6 @@ export default function ServicesPreview() {
                   <div className="flex items-start justify-between">
                     <span className="flex h-11 w-11 items-center justify-center border border-forest-900/12 text-forest-700 transition-colors duration-300 group-hover:border-champagne-500 group-hover:bg-champagne-400 group-hover:text-forest-950">
                       <Icon className="h-5 w-5" strokeWidth={1.75} aria-hidden="true" />
-                    </span>
-                    <span className="font-serif text-2xl italic text-forest-900/25">
-                      {service.number}
                     </span>
                   </div>
                   <h3 className="mt-6 text-lg font-bold leading-snug tracking-[-0.015em] text-forest-900">

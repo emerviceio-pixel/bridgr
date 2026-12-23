@@ -139,9 +139,6 @@ export default function About() {
                     <span className="flex h-11 w-11 items-center justify-center border border-forest-900/12 text-forest-700">
                       <Icon className="h-5 w-5" strokeWidth={1.75} aria-hidden="true" />
                     </span>
-                    <span className="font-serif text-2xl italic text-forest-900/25">
-                      0{index + 1}
-                    </span>
                   </div>
                   <h3 className="mt-6 text-xl font-bold tracking-[-0.015em] text-forest-900">
                     {value.title}

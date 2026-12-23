@@ -181,9 +181,6 @@ export default function Navbar() {
                       }
                     >
                       {link.label}
-                      <span className="text-[11px] font-semibold tracking-[0.22em] text-ivory-100/30">
-                        0{index + 1}
-                      </span>
                     </NavLink>
                   </motion.div>
                 ))}
