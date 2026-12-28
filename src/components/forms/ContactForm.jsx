@@ -1,7 +1,7 @@
-import { useEffect, useRef, useState } from 'react'
-import { CheckCircle2, ChevronDown, LoaderCircle, Send } from 'lucide-react'
+import { useState } from 'react'
+import { ChevronDown, Send } from 'lucide-react'
 import Button from '../ui/Button'
-import { contactPage } from '../../data/site'
+import { contactPage, siteConfig } from '../../data/site'
 
 const initialValues = {
   name: '',
@@ -73,14 +73,7 @@ function Field({ id, label, error, required = false, className = '', children })
 export default function ContactForm() {
   const [values, setValues] = useState(initialValues)
   const [errors, setErrors] = useState({})
-  const [status, setStatus] = useState('idle') // idle | submitting | success
-  const [submittedName, setSubmittedName] = useState('')
   const [honeypot, setHoneypot] = useState('')
-  const successHeadingRef = useRef(null)
-
-  useEffect(() => {
-    if (status === 'success') successHeadingRef.current?.focus()
-  }, [status])
 
   const fieldClass = (field) =>
     `w-full rounded-none border bg-ivory-50 px-4 py-3.5 text-sm text-forest-900 placeholder:text-stone-400 transition-colors duration-200 ${
@@ -118,14 +111,10 @@ export default function ContactForm() {
     })
   }
 
-  const handleSubmit = async (event) => {
+  const handleSubmit = (event) => {
     event.preventDefault()
 
-    // Honeypot: silently accept bot submissions without processing
-    if (honeypot) {
-      setStatus('success')
-      return
-    }
+    if (honeypot) return
 
     const nextErrors = validateAll(values)
     setErrors(nextErrors)
@@ -136,62 +125,22 @@ export default function ContactForm() {
       return
     }
 
-    setStatus('submitting')
-    setSubmittedName(values.name.trim().split(/\s+/)[0])
+    const message = [
+      'Hello Lamamda, I would like to request a consultation.',
+      '',
+      `Name: ${values.name.trim()}`,
+      `Email: ${values.email.trim()}`,
+      `Phone: ${values.phone.trim() || 'Not provided'}`,
+      `Service: ${values.service}`,
+      '',
+      `Project details: ${values.message.trim()}`,
+    ].join('\n')
+    const whatsappNumber = siteConfig.phones[0].href.replace(/\D/g, '')
 
-    // ------------------------------------------------------------------
-    // TODO: FORM INTEGRATION POINT
-    // Replace this simulated submission with a real request, e.g.:
-    //
-    // await fetch('/api/contact', {
-    //   method: 'POST',
-    //   headers: { 'Content-Type': 'application/json' },
-    //   body: JSON.stringify(values),
-    // })
-    //
-    // Validate the response and surface errors to the user.
-    // ------------------------------------------------------------------
-    await new Promise((resolve) => setTimeout(resolve, 900))
-
-    setStatus('success')
-    setValues(initialValues)
-    setErrors({})
-  }
-
-  const resetForm = () => {
-    setStatus('idle')
-    setSubmittedName('')
-  }
-
-  if (status === 'success') {
-    return (
-      <div
-        role="status"
-        aria-live="polite"
-        className="flex h-full flex-col items-start justify-center p-8 sm:p-10 lg:p-12"
-      >
-        <span className="flex h-14 w-14 items-center justify-center rounded-full bg-forest-900 text-champagne-300">
-          <CheckCircle2 className="h-7 w-7" aria-hidden="true" />
-        </span>
-        <h3
-          ref={successHeadingRef}
-          tabIndex={-1}
-          className="mt-6 text-2xl font-extrabold tracking-[-0.02em] text-forest-900 outline-none sm:text-3xl"
-        >
-          Thank you{submittedName ? `, ${submittedName}` : ''}.
-        </h3>
-        <p className="mt-3 max-w-md text-base leading-relaxed text-stone-600">
-          Your enquiry has been received. A Lamamda solar specialist will review
-          your details and get back to you within one business day.
-        </p>
-        <Button variant="primary" className="mt-8" onClick={resetForm}>
-          Send another enquiry
-        </Button>
-      </div>
+    window.location.assign(
+      `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`,
     )
   }
-
-  const submitting = status === 'submitting'
 
   return (
     <form noValidate onSubmit={handleSubmit} className="p-8 sm:p-10 lg:p-12">
@@ -317,12 +266,10 @@ export default function ContactForm() {
           type="submit"
           variant="primary"
           size="lg"
-          disabled={submitting}
-          icon={submitting ? LoaderCircle : Send}
-          iconClassName={submitting ? 'animate-spin' : undefined}
+          icon={Send}
           className="w-full sm:w-auto"
         >
-          {submitting ? 'Sending enquiry…' : 'Send Enquiry'}
+          Send via WhatsApp
         </Button>
         <p className="text-xs leading-relaxed text-stone-500">
           Fields marked <span className="text-champagne-600">*</span> are

@@ -21,7 +21,7 @@ export const siteConfig = {
 
   // Contact details supplied by Lamamda.
   phones: [
-    { label: '050 874 6823', href: 'tel:+233508746332' },
+    { label: '050 874 6823', href: 'tel:+233508746823' },
   ],
   email: 'lamamda@proton.me',
   emailHref: 'mailto:lamamda@proton.me',

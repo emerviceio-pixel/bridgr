@@ -109,8 +109,8 @@ export default function Contact() {
                 </ul>
 
                 <p className="mt-6 text-xs leading-relaxed text-ivory-100/45">
-                  Prefer to write? Use the form and we will reply within one
-                  business day.
+                  Prefer WhatsApp? Use the form to open a prefilled message and
+                  send your enquiry.
                 </p>
               </div>
             </div>

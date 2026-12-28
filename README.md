@@ -185,14 +185,11 @@ Nearly all copy, images, links and figures live in **`src/data/site.js`**. Updat
 
 ## Contact form integration
 
-`src/components/forms/ContactForm.jsx` implements complete client-side behaviour:
+`src/components/forms/ContactForm.jsx` validates enquiries in the browser and opens a prefilled WhatsApp message to Lamamda's configured phone number. No backend or email service is required; the visitor must press **Send** in WhatsApp to complete delivery.
 
 - Required field validation (name, email, phone optional, service interest, message) with inline, screen-reader-friendly error messages.
 - Email format validation and a minimum character count on the message.
-- Loading state, disabled submit while sending and a clear success confirmation panel.
-- Honeypot field spam protection and an accessible status region (`role="status"`).
-
-The submission handler contains an integration point for a serverless function, Formspree, Resend, or a CRM endpoint. Keep validation server-side as well.
+- A hidden honeypot field to quietly ignore automated submissions.
 
 Other clickable contact points (`tel:`, `mailto:`) are wired to `siteConfig.phones`, `siteConfig.email` and `siteConfig.address`.
 
