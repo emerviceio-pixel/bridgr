@@ -184,11 +184,6 @@ export default function ContactForm() {
           Your enquiry has been received. A Lamamda solar specialist will review
           your details and get back to you within one business day.
         </p>
-        <p className="mt-6 max-w-md text-xs leading-relaxed text-stone-500">
-          Demonstration mode — this form is not yet connected to an inbox.
-          Connect your endpoint at the marked integration point in{' '}
-          <code className="font-semibold text-forest-900">ContactForm.jsx</code>.
-        </p>
         <Button variant="primary" className="mt-8" onClick={resetForm}>
           Send another enquiry
         </Button>
